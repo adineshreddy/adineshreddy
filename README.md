@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Dinesh%20Ande&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Agentic%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Dinesh%20Reddy%20Ande&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Agentic%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <a href="https://github.com/adineshreddy">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Master's+student+%40+University+of+Florida+%F0%9F%90%8A;Ex-Specialist+Programmer+%40+Infosys+%E2%9A%99%EF%B8%8F;Building+agentic+%2B+multimodal+RAG+systems+%F0%9F%A4%96;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+Kafka+%E2%80%A2+LangChain" alt="typing"/>
