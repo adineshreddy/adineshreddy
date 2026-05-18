@@ -20,7 +20,7 @@
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" /><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /></picture>&nbsp;About me
 
 ```yaml
-name: Dinesh Ande
+name: Dinesh Reddy Ande
 location: Gainesville, FL  🇺🇸
 education:
   degree: M.S. Computer Science
